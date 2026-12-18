@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dist-server/
+.env
+.env.local
+data/*.db
+data/*.db-shm
+data/*.db-wal
+backups/
+logs/
